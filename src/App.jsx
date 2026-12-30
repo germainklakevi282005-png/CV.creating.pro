@@ -22,20 +22,20 @@ gsap.registerPlugin(ScrollTrigger)
  * Remplace également public/cv.pdf par ton vrai fichier PDF.
  */
 const PROFILE = {
-  initials: 'CL',
-  shortName: 'C. Laurent',
-  fullName: 'Camille Laurent',
-  title: "Architecte d'intérieur & Directrice Artistique",
+  initials: 'GL',
+  shortName: 'G. Legrand',
+  fullName: 'German Legrand',
+  title: 'Ingénieur Agronome',
   // Laisse vide pour afficher les initiales dans le cercle placeholder,
   // ou renseigne un chemin/URL d'image (ex: '/photo.jpg').
   avatarUrl: '',
   heroImage:
     'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=80',
   cvFile: './cv.pdf',
-  cvDownloadName: 'CV-Camille-Laurent.pdf',
+  cvDownloadName: 'CV-German-Legrand.pdf',
   stats: [
     { value: "8 ans d'expérience" },
-    { value: '42 projets' },
+    { value: '5 projets' },
     { value: 'Paris' },
   ],
   about:
@@ -122,7 +122,7 @@ const PROFILE = {
     },
   ],
   contact: {
-    email: 'bonjour@camillelaurent.fr',
+    email: 'bonjour@germanlegrand.fr',
     phone: '+33 6 12 34 56 78',
     location: 'Paris, France',
     linkedin: 'https://linkedin.com',
